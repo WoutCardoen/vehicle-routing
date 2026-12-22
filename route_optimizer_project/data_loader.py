@@ -2,7 +2,7 @@ import pandas as pd
 
 
 def load_stock(path):
-    df = pd.read_excel(r"C:\Users\woutc\OneDrive\Documenten\code\vehicle routing\LQUA.XLSX")
+    df = pd.read_excel(path)
     columns = [
         "Artikel",
         "Vestiging",
